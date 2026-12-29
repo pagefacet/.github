@@ -30,6 +30,8 @@
 | [pagefacet/pagefacet-python](https://github.com/pagefacet/pagefacet-python) | Sync & async (`httpx`) Python SDK (`pagefacet`) + Google Colab notebook | MIT |
 | [pagefacet/pagefacet-js](https://github.com/pagefacet/pagefacet-js) | Zero-dependency native `fetch` TypeScript & JavaScript SDK (`pagefacet`, `@pagefacet/pagefacet`) | MIT |
 | [pagefacet/n8n-nodes-pagefacet](https://github.com/pagefacet/n8n-nodes-pagefacet) | Official n8n community node + ready-to-import workflow templates | MIT |
+| [pagefacet/apify-pagefacet-scraper](https://github.com/pagefacet/apify-pagefacet-scraper) | Apify Pay-Per-Event Actor for screenshots, Markdown, ComputedDesign tokens, and site checks | — |
+| [pagefacet/dify-plugin-pagefacet](https://github.com/pagefacet/dify-plugin-pagefacet) | Official Dify tool plugin (5 read-only tools) | MIT |
 
 **PageFacet 面向开发者与 AI Agent 提供公开网页截图、干净 Markdown 提取、ComputedDesign 设计令牌与站点诊断 API 及托管 MCP 服务**：按量计费余额永不过期（`$1 = 10,000 credits`），单视口截图+Markdown+设计令牌 `$3/1K`、双端 PC+H5 `$5/1K`、Reader Markdown 与站点体检 `$0.50/1K`，业务失败与 24 小时缓存命中均 `$0` 计费，并支持 Base 主网 `x402` USDC 按次结算。
 
